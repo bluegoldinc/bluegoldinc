@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlueGoldInc — Digital Blue Gold · $BEGICOIN</title>
+  <meta name="description" content="BlueGoldInc ($BEGICOIN) is a decentralized digital coin with a 1,000,000,000 max supply. 210,000,000 (21%) is mined by humans solving CAPTCHAs. Digital scarcity, reimagined." />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- global animated 3D background — visible behind every section while scrolling (except the footer) -->
+  <div class="bg-3d" id="bgCanvas" aria-hidden="true"></div>
+  <div class="bg-veil" aria-hidden="true"></div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="BlueGoldInc home">
+        <img class="brand-img" src="assets/logo.png" alt="BlueGoldInc" />
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#about">How it works</a>
+        <a href="#why">Why $BEGICOIN</a>
+        <a href="#token">$BEGICOIN</a>
+        <a href="about.html">Whitepaper</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="social social--nav">
+          <a href="https://github.com/bluegoldinc" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+          <a href="https://t.me/bluegoldinc" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+          <a href="https://x.com/bluegoldinc" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+        </span>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <h1 class="hero-title">BLUE GOLD INC</h1>
+
+      <div class="hero-cols">
+        <div class="hero-col hero-col--label">
+          <p class="eyebrow">$BEGICOIN<br />Digital Blue Gold</p>
+        </div>
+        <div class="hero-col hero-col--main">
+          <p>
+            A decentralized digital coin with a max supply of
+            <strong>1,000,000,000 $BEGICOIN</strong> — and <strong>210,000,000 (21%)</strong>
+            released to the community purely through Proof-of-Human mining.
+          </p>
+        </div>
+        <div class="hero-col hero-col--aside">
+          <p>
+            Bitcoin-inspired scarcity, reimagined as Proof&#8209;of&#8209;Human:
+            prove you're real, crack the CAPTCHA, and claim your share of blue
+            gold before the last coin is mined.
+          </p>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <a href="dashboard.html" class="btn btn-solid">⛏ Start Mining</a>
+        <a href="about.html" class="btn btn-outline">Read Whitepaper</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== $BEGICOIN ===================== -->
+  <section class="section section--token" id="token">
+    <div class="container token-inner">
+      <p class="eyebrow token-eyebrow">The native coin of BlueGoldInc</p>
+      <h2 class="token-title">$BEGICOIN</h2>
+      <!-- launch countdown -->
+      <p class="cd-heading">🚀 Launch · 5 June 2026 · 6:00 PM UTC</p>
+      <div class="countdown" id="countdown" data-deadline="2026-06-05T18:00:00Z" aria-label="Launch countdown">
+        <div class="cd-unit"><span class="cd-num" id="cd-days">00</span><span class="cd-label">Days</span></div>
+        <span class="cd-sep">:</span>
+        <div class="cd-unit"><span class="cd-num" id="cd-hours">00</span><span class="cd-label">Hours</span></div>
+        <span class="cd-sep">:</span>
+        <div class="cd-unit"><span class="cd-num" id="cd-mins">00</span><span class="cd-label">Minutes</span></div>
+        <span class="cd-sep">:</span>
+        <div class="cd-unit"><span class="cd-num" id="cd-secs">00</span><span class="cd-label">Seconds</span></div>
+      </div>
+
+      <!-- ====== EDIT ONLY #caAddr: replace "coming soon" with your real CA. ======
+           The Copy button AND the "Buy on pump.fun" link update automatically. -->
+      <div class="token-cta">
+        <div class="ca-box">
+          <span class="ca-label">CA</span>
+          <code class="ca-addr" id="caAddr">coming soon</code>
+          <button class="ca-copy" id="caCopy" type="button" aria-label="Copy contract address">Copy</button>
+        </div>
+        <a href="https://pump.fun" class="btn btn-solid token-buy" id="buyPump" target="_blank" rel="noopener">Buy on pump.fun</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <section class="section section--about" id="about">
+    <div class="container">
+      <h2 class="section-title">
+        Digital gold, <span class="accent">mined by humans</span>,<br />
+        not machines
+      </h2>
+
+      <div class="card-grid">
+        <!-- Card 1 -->
+        <article class="card">
+          <div class="card-visual" data-img="assets/about-1.png">
+            <img class="card-img" src="assets/about-1.png" alt="" loading="lazy"
+                 onerror="this.closest('.card-visual').classList.add('img-missing')" />
+          </div>
+          <div class="card-body">
+            <h3>1,000,000,000 max —<br />210,000,000 mineable</h3>
+            <p>
+              $BEGICOIN has a fixed maximum supply of one billion coins. Of these,
+              210,000,000 (21%) are released to the community purely through
+              mining. Every mined coin brings the network closer to that cap —
+              and once it's reached, no more $BEGICOIN can ever be mined. Scarcity is
+              written into the rules.
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <div class="card-visual" data-img="assets/about-2.png">
+            <img class="card-img" src="assets/about-2.png" alt="" loading="lazy"
+                 onerror="this.closest('.card-visual').classList.add('img-missing')" />
+          </div>
+          <div class="card-body">
+            <h3>Mined by solving<br />CAPTCHAs (Proof-of-Human)</h3>
+            <p>
+              Instead of burning electricity, $BEGICOIN is mined with human effort.
+              Open the dashboard, solve a CAPTCHA, and claim your reward. The
+              challenges escalate — from image CAPTCHAs to audio CAPTCHAs — so
+              every coin is earned, not farmed by bots.
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 3 (wide) -->
+        <article class="card card--wide">
+          <div class="card-body">
+            <h3>
+              Decentralized, transparent, and fair — a true digital
+              store of blue&nbsp;gold
+            </h3>
+            <p>
+              The mining pool is a fair launch — no pre-mine, no insider mining.
+              The global mined supply is tracked live and visible to everyone,
+              and mining halts automatically the instant the 210,000,000th
+              mineable $BEGICOIN is claimed. What you mine is yours.
+            </p>
+          </div>
+          <div class="card-visual card-visual--side" data-img="assets/about-3.png">
+            <img class="card-img" src="assets/about-3.png" alt="" loading="lazy"
+                 onerror="this.closest('.card-visual').classList.add('img-missing')" />
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WHY $BEGICOIN ===================== -->
+  <section class="section section--why" id="why">
+    <div class="container">
+      <h2 class="section-title center">Why $BEGICOIN</h2>
+
+      <div class="why-grid">
+        <article class="card card--why">
+          <div class="card-visual card-visual--strip" data-img="assets/why-1.png">
+            <img class="card-img" src="assets/why-1.png" alt="" loading="lazy"
+                 onerror="this.closest('.card-visual').classList.add('img-missing')" />
+          </div>
+          <div class="card-body">
+            <h3>Fixed supply,<br />forever</h3>
+            <p>
+              1,000,000,000 $BEGICOIN max — with only 210,000,000 ever mineable. A hard
+              cap enforced in code makes $BEGICOIN a scarce digital asset.
+            </p>
+          </div>
+        </article>
+
+        <article class="card card--why">
+          <div class="card-visual card-visual--strip" data-img="assets/why-2.png">
+            <img class="card-img" src="assets/why-2.png" alt="" loading="lazy"
+                 onerror="this.closest('.card-visual').classList.add('img-missing')" />
+          </div>
+          <div class="card-body">
+            <h3>Proof-of-Human<br />mining</h3>
+            <p>
+              No mining rigs, no power bills. Just you versus a CAPTCHA that grows
+              harder over time — image puzzles first, then audio challenges.
+            </p>
+          </div>
+        </article>
+
+        <article class="card card--why">
+          <div class="card-visual card-visual--strip" data-img="assets/why-3.png">
+            <img class="card-img" src="assets/why-3.png" alt="" loading="lazy"
+                 onerror="this.closest('.card-visual').classList.add('img-missing')" />
+          </div>
+          <div class="card-body">
+            <h3>Fair launch,<br />zero pre-mine</h3>
+            <p>
+              The team holds no advantage. Every $BEGICOIN in existence was mined by
+              a real person, one solved challenge at a time.
+            </p>
+          </div>
+        </article>
+
+        <!-- Row 2: two wide cards -->
+        <article class="card card--why card--wide">
+          <div class="card-body">
+            <h3>Watch the global supply fill up — live</h3>
+            <p>
+              A real-time counter tracks how much of the 210,000,000 mining cap
+              has been claimed across the whole network. As the bar fills, the
+              remaining blue gold gets rarer and harder to claim — exactly like
+              the real thing.
+            </p>
+          </div>
+          <div class="card-visual card-visual--side" data-img="assets/why-4.png">
+            <img class="card-img" src="assets/why-4.png" alt="" loading="lazy"
+                 onerror="this.closest('.card-visual').classList.add('img-missing')" />
+          </div>
+        </article>
+
+        <article class="card card--why card--wide">
+          <div class="card-body">
+            <h3>Sign in, mine, and own your blue gold</h3>
+            <p>
+              Connect a wallet or sign in with an email OTP, then start mining.
+              Your balance and full mining history are recorded to your account
+              and climb the live leaderboard of miners.
+            </p>
+          </div>
+          <div class="card-visual card-visual--side" data-img="assets/why-5.png">
+            <img class="card-img" src="assets/why-5.png" alt="" loading="lazy"
+                 onerror="this.closest('.card-visual').classList.add('img-missing')" />
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA ===================== -->
+  <section class="section section--cta" id="start">
+    <div class="container cta-inner">
+      <h2 class="section-title center">Start mining $BEGICOIN today</h2>
+      <p class="cta-sub">
+        Only 210,000,000 $BEGICOIN (of the 1,000,000,000 supply) are mineable. Every
+        coin you don't mine, someone else will. Open the dashboard and stake your
+        claim to digital blue gold.
+      </p>
+      <div class="hero-actions center">
+        <a href="dashboard.html" class="btn btn-solid">⛏ Open Dashboard</a>
+        <a href="about.html" class="btn btn-outline">Read Whitepaper</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img class="brand-img footer-logo" src="assets/logo.png" alt="BlueGoldInc" />
+      <div class="footer-brand">BlueGoldInc</div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#about">How it works</a>
+        <a href="#why">Why $BEGICOIN</a>
+        <a href="#token">$BEGICOIN</a>
+        <a href="about.html">Whitepaper</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+      <span class="social social--footer">
+        <a href="https://github.com/bluegoldinc" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+        <a href="https://t.me/bluegoldinc" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+        <a href="https://x.com/bluegoldinc" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+      </span>
+      <p class="footer-fine">© 2026 BlueGoldInc — Digital blue gold, mined by humans. Max supply 1,000,000,000 $BEGICOIN · 210,000,000 mineable.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/orb.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

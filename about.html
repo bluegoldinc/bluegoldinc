@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Whitepaper — BlueGoldInc · $BEGICOIN</title>
+  <meta name="description" content="BlueGoldInc ($BEGICOIN) whitepaper: a Bitcoin-inspired digital coin with a 1,000,000,000 max supply (210,000,000 mineable), mined by humans through Proof-of-Human CAPTCHAs. Tokenomics & roadmap." />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="bg-3d" id="bgCanvas" aria-hidden="true"></div>
+  <div class="bg-veil" aria-hidden="true"></div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="index.html#top" class="brand" aria-label="BlueGoldInc home">
+        <img class="brand-img" src="assets/logo.png" alt="BlueGoldInc" />
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html#about">How it works</a>
+        <a href="index.html#token">$BEGICOIN</a>
+        <a href="about.html" class="is-active" aria-current="page">Whitepaper</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+      <div class="header-actions">
+        <span class="social social--nav">
+          <a href="https://github.com/bluegoldinc" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+          <a href="https://t.me/bluegoldinc" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+          <a href="https://x.com/bluegoldinc" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+        </span>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== INTRO ===================== -->
+    <section class="section" style="padding-top:130px;">
+      <div class="container">
+        <div class="page-head">
+          <p class="eyebrow">Whitepaper · v1.0</p>
+          <h1>BlueGoldInc <span class="accent">$BEGICOIN</span></h1>
+          <p class="lead">
+            A decentralized, hard-capped digital coin mined by humans — not
+            machines. Bitcoin's scarcity, reimagined as Proof-of-Human.
+          </p>
+        </div>
+
+        <div class="prose">
+          <h3>1. Abstract</h3>
+          <p>
+            BlueGoldInc ($BEGICOIN) is a digital store of value built on a single,
+            uncompromising principle: <strong>verifiable scarcity</strong>. The
+            maximum supply is fixed at <strong>1,000,000,000 $BEGICOIN</strong>, of
+            which <strong>210,000,000 (21%)</strong> is released to the community
+            purely through mining. Inspired by Bitcoin's fixed supply, $BEGICOIN
+            replaces energy-intensive Proof-of-Work with
+            <strong>Proof-of-Human</strong> — mineable coins are minted only when
+            a real person solves a CAPTCHA challenge.
+          </p>
+          <p>
+            The result is "blue gold": a scarce digital asset whose community
+            share is distributed fairly, in the open, to the people who show up
+            and do the work. The mining pool has no pre-mine and no insider
+            advantage — every mined coin is earned. The remaining 790,000,000
+            (79%) is transparently allocated to ecosystem, treasury, team, and
+            liquidity (see Tokenomics).
+          </p>
+
+          <h3>2. How mining works</h3>
+          <p>
+            Miners sign in to the dashboard with a wallet or an email OTP and are
+            served a CAPTCHA. Each correctly solved challenge mints a fixed
+            reward of $BEGICOIN to the miner's balance and advances the global mined
+            counter. To keep emission fair and bot-resistant, challenges
+            <strong>escalate in difficulty</strong>: easy image CAPTCHAs first,
+            then harder distorted-image CAPTCHAs, then audio CAPTCHAs.
+          </p>
+          <p>
+            A protocol-level hard cap guarantees the network can never mine more
+            than <strong>210,000,000 $BEGICOIN</strong> — the community share of the
+            1,000,000,000 total supply. As the global mined total approaches the
+            cap, the final reward is trimmed precisely so it lands exactly on
+            210,000,000 — after which mining closes permanently.
+          </p>
+
+          <h3>3. Why Proof-of-Human</h3>
+          <p>
+            Proof-of-Work secures Bitcoin by making coins expensive to produce in
+            electricity. $BEGICOIN makes coins expensive to produce in
+            <em>human attention</em>. This keeps distribution wide and egalitarian
+            — anyone with a few minutes can mine — while the escalating CAPTCHA
+            difficulty raises the cost of farming coins at scale.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TOKENOMICS ===================== -->
+    <section class="section" id="tokenomics">
+      <div class="container">
+        <h2 class="section-title center">Tokenomics</h2>
+
+        <div class="token-stats">
+          <div class="tstat"><span class="tstat-num">1,000,000,000</span><span class="tstat-label">Max supply</span></div>
+          <div class="tstat"><span class="tstat-num">210,000,000</span><span class="tstat-label">Mineable · 21%</span></div>
+          <div class="tstat"><span class="tstat-num">790,000,000</span><span class="tstat-label">Allocations · 79%</span></div>
+        </div>
+
+        <div class="tok-list">
+          <div class="tok-row"><span>Name / Ticker</span><span>BlueGoldInc · $BEGICOIN</span></div>
+          <div class="tok-row"><span>Maximum supply</span><span>1,000,000,000 $BEGICOIN</span></div>
+          <div class="tok-row"><span>Mining / Community (CAPTCHA)</span><span>210,000,000 · 21%</span></div>
+          <div class="tok-row"><span>Ecosystem &amp; rewards</span><span>250,000,000 · 25%</span></div>
+          <div class="tok-row"><span>Treasury / reserve</span><span>170,000,000 · 17%</span></div>
+          <div class="tok-row"><span>Team &amp; advisors (vested)</span><span>150,000,000 · 15%</span></div>
+          <div class="tok-row"><span>Liquidity &amp; exchanges</span><span>120,000,000 · 12%</span></div>
+          <div class="tok-row"><span>Marketing &amp; partnerships</span><span>100,000,000 · 10%</span></div>
+          <div class="tok-row"><span>Mining pre-mine</span><span>0% — fair launch</span></div>
+        </div>
+        <p class="prose" style="margin-top:22px;text-align:center;color:var(--text-faint);font-size:13px;">
+          The 790,000,000 $BEGICOIN (79%) non-mining allocation is reserved/vested for
+          ecosystem growth, treasury, team, liquidity and partnerships. Only the
+          210,000,000 (21%) community pool is mineable via CAPTCHA.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== ROADMAP ===================== -->
+    <section class="section" id="roadmap">
+      <div class="container">
+        <h2 class="section-title center">Roadmap</h2>
+        <div class="roadmap">
+          <div class="rm-item">
+            <span class="rm-phase">Phase 1</span>
+            <div>
+              <h3>Genesis &amp; fair-mining launch</h3>
+              <p>Dashboard goes live. Wallet / OTP login, image CAPTCHA mining, the global 210,000,000 mining counter, and the live miners leaderboard.</p>
+            </div>
+          </div>
+          <div class="rm-item">
+            <span class="rm-phase">Phase 2</span>
+            <div>
+              <h3>Escalating challenges</h3>
+              <p>Harder distorted-image CAPTCHAs and audio CAPTCHAs roll out, plus per-miner history and anti-bot heuristics to keep emission fair.</p>
+            </div>
+          </div>
+          <div class="rm-item">
+            <span class="rm-phase">Phase 3</span>
+            <div>
+              <h3>On-chain settlement</h3>
+              <p>Bridge mined $BEGICOIN balances to a public chain with a verifiable, capped contract and a transparent claim of every coin mined to date.</p>
+            </div>
+          </div>
+          <div class="rm-item">
+            <span class="rm-phase">Phase 4</span>
+            <div>
+              <h3>Scarcity endgame</h3>
+              <p>As the mined total nears 210,000,000, rewards taper to land exactly on the cap. Once the final mineable $BEGICOIN is claimed, mining closes forever.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-actions center" style="margin-top:48px;">
+          <a href="dashboard.html" class="btn btn-solid">⛏ Start Mining</a>
+          <a href="index.html" class="btn btn-outline">Back to home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img class="brand-img footer-logo" src="assets/logo.png" alt="BlueGoldInc" />
+      <div class="footer-brand">BlueGoldInc</div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="index.html#about">How it works</a>
+        <a href="index.html#token">$BEGICOIN</a>
+        <a href="about.html">Whitepaper</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+      <span class="social social--footer">
+        <a href="https://github.com/bluegoldinc" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+        <a href="https://t.me/bluegoldinc" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+        <a href="https://x.com/bluegoldinc" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+      </span>
+      <p class="footer-fine">© 2026 BlueGoldInc — Digital blue gold, mined by humans. Max supply 1,000,000,000 $BEGICOIN · 210,000,000 mineable.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/orb.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
